@@ -1,0 +1,19 @@
+تحديث اللغة — Arabic / English
+================================
+يمكن اختيار اللغة من شاشة تسجيل الدخول، زر اللغة أعلى صفحات النظام،
+أو إعدادات اللغة. تُحفظ اللغة المختارة في المتصفح.
+تُترجم عناصر الواجهة والتقارير المطبوعة وملفات CSV، وتُضبط اتجاهات
+القراءة RTL/LTR. تظل قيم البيانات الفعلية ومعرّفات المراكز والصلاحيات
+ومفاتيح التخزين كما هي، حتى لا يؤثر تبديل اللغة على عمليات الحفظ.
+تبقى الرسائل الحرة وبيانات المستخدمين التي يكتبونها بأنفسهم بلغتها الأصلية.
+لا توجد خدمة ترجمة آلية خارجية، وتظل النسخة تجريبية محلية ولا تُستخدم
+لحفظ بيانات مرضى حقيقية.
+
+Choose the language on the sign-in screen, from the language button at the
+top of system pages, or from Language Settings. The preference is saved in
+the browser. Interface labels, printed reports and CSV reports are localised
+and the reading direction switches between RTL and LTR. Internal data values,
+clinic identifiers, roles and storage keys remain canonical.
+Free-text user messages and user-entered details retain their original language.
+There is no external machine translation service. This is a local prototype
+and must not be used for real patient data.
